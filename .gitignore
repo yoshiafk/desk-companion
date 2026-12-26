@@ -1,0 +1,24 @@
+# Python
+.venv-win/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Local machine config
+config.json
+
+# Android / Gradle
+android-app/.gradle/
+android-app/local.properties
+android-app/**/build/
+android-app/.idea/
+*.iml
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sumi-e Gallery: Warm Obsidian Ink + Warm Ivory Paper + Celadon Sage -->
+    <color name="bg_ground">#111110</color>
+    <color name="bg_surface">#181715</color>
+    <color name="bg_elevated">#22201D</color>
+    <color name="bg_keycap">#171614</color>
+    <color name="bg_keycap_pressed">#24221F</color>
+    <color name="hairline">#2A2824</color>
+    <color name="border_keycap">#38352F</color>
+
+    <color name="ink_primary">#EDE8DF</color>
+    <color name="ink_secondary">#9E988D</color>
+    <color name="ink_dim">#857F75</color>
+
+    <!-- Primary accent: Celadon Sage -->
+    <color name="accent_primary">#8FB9A8</color>
+    <color name="accent_soft">#1A2420</color>
+
+    <!-- Semantic real-state colors harmonized for Sumi-e Gallery -->
+    <color name="state_live">#7CC4A6</color>
+    <color name="state_live_bg">#15221D</color>
+    <color name="state_wifi">#84B3CC</color>
+    <color name="state_wifi_bg">#152026</color>
+    <color name="state_warn">#D9B675</color>
+    <color name="state_warn_bg">#241E14</color>
+    <color name="state_alert">#E07A7A</color>
+    <color name="state_alert_bg">#271717</color>
+
+    <color name="dim_veil">#F00B0B0A</color>
+</resources>

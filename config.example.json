@@ -1,0 +1,83 @@
+{
+  "bind_host": "127.0.0.1",
+  "auth_token": "",
+  "port": 8765,
+  "telemetry_interval_ms": 250,
+  "idle_dim_seconds": 300,
+  "auto_profile_switch": true,
+  "adb_path": "../../platform-tools/adb.exe",
+  "battery_cap": {
+    "enabled": true,
+    "stop_pct": 60,
+    "resume_pct": 50,
+    "usb_current_boost": true
+  },
+  "sensors": {
+    "auto_brightness": true,
+    "min_brightness": 0.10,
+    "max_brightness": 0.45,
+    "proximity_wave_mute": false
+  },
+  "power_sync": {
+    "shutdown_mode": "deep_sleep",
+    "offline_sleep_seconds": 15,
+    "boot_animation": true,
+    "boot_sound": true,
+    "sound_output": "phone",
+    "sound_volume": 0.65
+  },
+  "game_boost": {
+    "enabled": true,
+    "graceful_close": [
+      "Antigravity.exe",
+      "chrome.exe",
+      "msedge.exe",
+      "LINE.exe",
+      "fdm.exe"
+    ],
+    "close_processes": [
+      "Antigravity.exe",
+      "language_server.exe",
+      "chrome.exe",
+      "msedge.exe",
+      "LINE.exe",
+      "fdm.exe",
+      "iCloudHome.exe",
+      "iCloudPhotos.exe",
+      "iCloudCKKS.exe",
+      "WeMod.Overlay.exe",
+      "EdgeGameAssist.exe",
+      "SpotifyXboxGamebarWebView.exe"
+    ],
+    "stop_wsl_build_daemons": true,
+    "grace_wait_seconds": 1.6
+  },
+  "pages": [
+    {
+      "id": "gaming",
+      "label": "GAMING",
+      "match_processes": ["examplegame.exe"],
+      "actions": [
+        { "id": "audio_cycle", "label": "Audio\nOutput", "icon": "speaker", "color": "#F1F5F9", "type": "audio_cycle" },
+        { "id": "mic_mute", "label": "Mic\nMute", "icon": "mic", "color": "#F1F5F9", "type": "mic_mute" },
+        { "id": "game_launcher", "label": "Launch\nGame", "icon": "game", "color": "#60A5FA", "type": "launch", "target": "C:\\Games\\ExampleGame\\launcher.exe", "cwd": "C:\\Games\\ExampleGame", "game_boost": true, "focus_exes": ["examplegame.exe"] },
+        { "id": "steam", "label": "Steam", "icon": "game", "color": "#60A5FA", "type": "steam_drawer", "target": "C:\\Program Files (x86)\\Steam\\steam.exe" },
+        { "id": "discord", "label": "Discord", "icon": "chat", "color": "#F1F5F9", "type": "url", "target": "discord://" },
+        { "id": "screenshot", "label": "Capture\nScreen", "icon": "camera", "color": "#F1F5F9", "type": "screenshot" }
+      ]
+    },
+    {
+      "id": "coding",
+      "label": "CODING",
+      "match_processes": ["antigravity.exe", "code.exe", "cursor.exe", "windowsterminal.exe"],
+      "actions": [
+        { "id": "audio_cycle", "label": "Audio\nOutput", "icon": "speaker", "color": "#F1F5F9", "type": "audio_cycle" },
+        { "id": "mic_mute", "label": "Mic\nMute", "icon": "mic", "color": "#F1F5F9", "type": "mic_mute" },
+        { "id": "antigravity", "label": "Antigravity", "icon": "code", "color": "#60A5FA", "type": "launch", "target": "%LOCALAPPDATA%\\Programs\\antigravity\\Antigravity.exe" },
+        { "id": "terminal", "label": "Terminal", "icon": "terminal", "color": "#F1F5F9", "type": "launch", "target": "wt.exe" },
+        { "id": "taskmgr", "label": "Task\nMgr", "icon": "cpu", "color": "#F1F5F9", "type": "launch", "target": "taskmgr.exe" },
+        { "id": "screenshot", "label": "Capture\nScreen", "icon": "camera", "color": "#F1F5F9", "type": "screenshot" }
+      ]
+    }
+  ]
+}
